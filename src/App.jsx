@@ -12,7 +12,7 @@ function App() {
 
 
   return (
-    <>
+    <div className='border p-8 rounded-2xl'>
       <div className='text-4xl'>
         Count is = {count}
       </div>
@@ -55,7 +55,7 @@ function App() {
         </div>
 
       </div>
-    </>
+    </div>
   )
 }
 
